@@ -53,6 +53,5 @@ Through this project, I practised:
 
 ---
 
-**Project Status:** In Progress 🚧
 
 **Created as a beginner HTML project.**
